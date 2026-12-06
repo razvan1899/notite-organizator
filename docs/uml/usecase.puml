@@ -1,0 +1,34 @@
+@startuml
+left to right direction
+skinparam shadowing false
+skinparam monochrome true
+actor "Utilizator" as U
+actor "Destinatar" as D
+rectangle "Roast - aplicație de notițe și organizator" {
+  usecase "Autentificare" as Auth
+  usecase "Creare notă" as Create
+  usecase "Editare notă" as Edit
+  usecase "Organizare în categorii" as Organize
+  usecase "Căutare note" as Search
+  usecase "Partajare cu utilizator" as Share
+  usecase "Partajare prin link" as Link
+  usecase "Adăugare atașamente" as Attach
+  usecase "Selectare destinatar" as Recipient
+  usecase "Setare drepturi de acces" as Rights
+  usecase "Vizualizare notă partajată" as View
+  usecase "Editare notă partajată" as SharedEdit
+}
+U -- Auth
+U -- Create
+U -- Edit
+U -- Organize
+U -- Search
+U -- Share
+U -- Link
+D -- View
+D -- SharedEdit
+Attach ..> Create : <<extend>>
+Share ..> Recipient : <<include>>
+Share ..> Rights : <<include>>
+SharedEdit ..> View : <<extend>>\n[are drept de editare]
+@enduml

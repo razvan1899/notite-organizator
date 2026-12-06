@@ -1,0 +1,33 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+start
+:Creare sau modificare notă;
+:Criptare conținut (AES-256);
+:Salvare în SQLite și marcare în așteptare;
+if (Există conexiune la internet?) then (da)
+  if (Token valid?) then (da)
+  else (nu)
+    :Reautentificare;
+    if (Autentificare reușită?) then (da)
+    else (nu)
+      :Păstrare în coadă;
+      stop
+    endif
+  endif
+  :Trimitere date și versiune prin HTTPS/TLS;
+  if (Conflict de versiuni?) then (da)
+    :Rezolvare conflict (versiune sau copie);
+    :Retrimitere versiune rezolvată;
+  endif
+  if (Serverul confirmă salvarea?) then (da)
+    :Marcare ca sincronizată;
+    :Actualizare interfață;
+  else (nu)
+    :Păstrare în coadă și reîncercare ulterioară;
+  endif
+else (nu)
+  :Păstrare în coadă până la reconectare;
+endif
+stop
+@enduml
