@@ -4,13 +4,13 @@
 
 **Aplicație de notițe și organizator personal**
 
-`Proiect de planificare` · `Android \& iOS`
+`Proiect de planificare` · `Android & iOS`
 
 [Prototip Figma](https://www.figma.com/design/7HslYSZAfrKOItk4ITzYHT/Untitled?node-id=0-1&t=NOXS0HCdRz2z2xpo-1) · [Document SRS](docs/SRS.md) · [Studiu individual](docs/Studiu_individual.docx)
 
 </div>
 
-\---
+\
 
 ## Despre proiect
 
