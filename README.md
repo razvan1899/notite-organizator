@@ -29,7 +29,7 @@ Interfața folosește nuanțe calde de maro, bej și verde deschis, cu accent pe
   </tr>
   <tr>
     <td align="center"><img src="figma/acasa.png" alt="Ecranul principal Roast" width="300"></td>
-    <td align="center"><img src="figma/meniu\_notite.png" alt="Meniul de notițe Roast" width="300"></td>
+    <td align="center"><img src="figma/meniu_notite.png" alt="Meniul de notițe Roast" width="300"></td>
   </tr>
   <tr>
     <td>Planul zilei, sarcini și notița recentă.</td>
