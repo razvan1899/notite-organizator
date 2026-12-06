@@ -10,7 +10,7 @@
 
 </div>
 
-\
+
 
 ## Despre proiect
 
