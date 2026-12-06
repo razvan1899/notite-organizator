@@ -84,7 +84,7 @@ notite-organizator/
 
 </details>
 
-\---
+
 
 <div align="center">
 
