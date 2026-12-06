@@ -4,7 +4,7 @@ skinparam shadowing false
 skinparam monochrome true
 actor "Utilizator" as U
 actor "Destinatar" as D
-rectangle "Roast - aplicație de notițe și organizator" {
+rectangle {
   usecase "Autentificare" as Auth
   usecase "Creare notă" as Create
   usecase "Editare notă" as Edit
@@ -30,5 +30,5 @@ D -- SharedEdit
 Attach ..> Create : <<extend>>
 Share ..> Recipient : <<include>>
 Share ..> Rights : <<include>>
-SharedEdit ..> View : <<extend>>\n[are drept de editare]
+SharedEdit ..> View : <<extend>>
 @enduml
